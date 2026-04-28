@@ -1,0 +1,1 @@
+A team-developed C# console application for student database management, allowing users to add, update, delete, and search student records. The project demonstrates object-oriented programming and data handling concepts
